@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Stemmen van geheugen — Vertoningen & Impact</title>
+<meta name="description" content="Documentaire over Alzheimer: vertoningen met nagesprek en impacttoolkit. Boek een vertoning." />
+<style>
+  :root{--accent:#7b3cff;--bg:#fbfbfb;--text:#111;--muted:#555}
+  *{box-sizing:border-box}
+  body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; color:var(--text); background:var(--bg); line-height:1.45}
+  .wrap{max-width:980px;margin:0 auto;padding:28px}
+  header{display:grid;gap:20px;align-items:center;padding-top:20px}
+  .hero{display:grid;grid-template-columns:1fr;gap:18px}
+  h1{font-size:28px;margin:0 0 6px}
+  p.lead{margin:0;color:var(--muted);font-size:16px}
+  .cta-row{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+  .btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+  .video{aspect-ratio:16/9;background:#000;border-radius:12px;overflow:hidden}
+  iframe{width:100%;height:100%;border:0;display:block}
+  section{background:white;border-radius:12px;padding:18px;margin:18px 0;box-shadow:0 6px 18px rgba(12,12,12,0.06)}
+  .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+  @media (max-width:860px){.grid{grid-template-columns:1fr}}
+  .meta{font-size:14px;color:var(--muted)}
+  .partners{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .quote{font-style:italic;color:var(--muted);border-left:3px solid #eee;padding-left:12px}
+  form label{display:block;font-size:14px;margin-bottom:6px}
+  input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e6e6;margin-bottom:12px;font-size:14px}
+  footer{font-size:13px;color:var(--muted);padding:18px 0;text-align:center}
+  .small{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="hero">
+      <div>
+        <h1>Stemmen van geheugen</h1>
+        <p class="lead">Een documentaire over liefde, verlies en de vraag: wat betekent herinnering voor een gemeenschap? Organiseer een vertoning met nagesprek en toolkit.</p>
+        <div class="cta-row" style="margin-top:12px">
+          <a class="btn" href="#trailer">Bekijk trailer</a>
+          <a class="btn ghost" href="#boek">Boek een vertoning</a>
+        </div>
+      </div>
+      <div class="meta small">Impactdoel: 50 community-vertoningen in 12 maanden · Toolkit & Q&A inbegrepen</div>
+    </div>
+  </header>
+
+  <section id="trailer">
+    <div class="video" aria-hidden="false">
+      <!-- vervang VIDEO_ID door jouw YouTube of Vimeo id -->
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID?rel=0" title="Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div>
+      <h3>Waarom deze film?</h3>
+      <p>De film zet kleine, persoonlijke verhalen naast grotere vragen over zorg en beleid. We faciliteren gesprekken die lokaal kunnen leiden tot steun-groepen, training voor mantelzorgers en beleidsaanbevelingen.</p>
+
+      <h4>Wat we bieden</h4>
+      <ul>
+        <li>Digitale filmkopie & vertoningsrechten voor community-gebruik</li>
+        <li>Moderator-gids voor nagesprek (vragen, tijdschema)</li>
+        <li>Perskit met stills en korte makersbio</li>
+      </ul>
+
+      <h4>Quotes</h4>
+      <p class="quote">“Een zachte sleutel naar gesprekken die echt iets veranderen.” — Mantelzorger</p>
+    </div>
+
+    <aside>
+      <h4>Komende vertoningen</h4>
+      <p class="small">Wil je deze vertoning in jouw gemeente organiseren? Stuur je aanvraag in.</p>
+      <ul class="small">
+        <li>24 nov 2025 — Amsterdam, Buurtcentrum X — uitverkocht</li>
+        <li>12 dec 2025 — Rotterdam, Filmhuis Y — 20 plekken</li>
+        <li>19 jan 2026 — Groningen, Theater Z — beschikbaar</li>
+      </ul>
+      <div style="height:12px"></div>
+      <a class="btn" href="#boek">Boek een vertoning</a>
+    </aside>
+  </section>
+
+  <section id="boek">
+    <h3>Boek een vertoning</h3>
+    <form onsubmit="return handleSubmit(event)">
+      <label>Naam / organisatie<input id="fn" required></label>
+      <label>E-mail<input id="email" type="email" required></label>
+      <label>Gewenste datum<input id="date" placeholder="DD-MM-JJJJ"></label>
+      <label>Publiek / opzet (kort)<textarea id="notes" rows="3"></textarea></label>
+      <button class="btn" type="submit">Verstuur aanvraag</button>
+      <p class="small" style="margin-top:8px">Je ontvangt binnen enkele werkdagen een bevestiging en vertoningspakket.</p>
+    </form>
+  </section>
+
+  <section>
+    <h4>Pers & downloads</h4>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn ghost" href="/assets/perskit.pdf" download>Download perskit (PDF)</a>
+      <a class="btn ghost" href="/assets/stills.zip" download>Download stills</a>
+    </div>
+  </section>
+
+  <section>
+    <h4>Partners</h4>
+    <div class="partners">
+      <!-- voeg logo's of namen toe -->
+      <div class="small">Stichting Zorg X</div>
+      <div class="small">Filmhuis Y</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="small">© <span id="yr"></span> Regisseur Naam — Privacyverklaring</div>
+  </footer>
+</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  function handleSubmit(e){
+    e.preventDefault();
+    const name = document.getElementById('fn').value;
+    const email = document.getElementById('email').value;
+    const date = document.getElementById('date').value;
+    const notes = document.getElementById('notes').value;
+    // eenvoudige mailto: (werkt via gebruiker emailclient). Vervang adres.
+    const to = 'contact@jouwdomein.nl';
+    const subject = encodeURIComponent('Vertoning aanvraag: ' + name);
+    const body = encodeURIComponent('Naam/organisatie: ' + name + '\nE-mail: ' + email + '\nGewenste datum: ' + date + '\nOpzet: ' + notes);
+    window.location.href = 'mailto:'+to+'?subject='+subject+'&body='+body;
+    return false;
+  }
+</script>
+</body>
+</html>
